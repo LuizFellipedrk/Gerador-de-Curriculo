@@ -6,7 +6,7 @@ class UserCreate(BaseModel):
     password: str
 
 
-class Userout(BaseModel):
+class UserOut(BaseModel):
     id: int
     username: str
 
